@@ -4,5 +4,5 @@ The following diagram shows the network environment used for setup and testing o
 
 | Machine name | purpose  | IP address |  
 | ------------ | -------- | ----------- |
-| vyos         | fw       |  TBD |
+| fw-emily      | fw       |  TBD |
 | firezone     | where firezone is installed | TBD | 
