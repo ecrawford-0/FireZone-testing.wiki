@@ -1,4 +1,4 @@
-The following diagram shows the network environment used for setup and testing of FireZone.
+The following table shows machines used for setup and testing of FireZone.
 
 
 
