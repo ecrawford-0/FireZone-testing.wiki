@@ -12,7 +12,7 @@ Deliverables:
 
 ## Documents  
 - [Deployment testing](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment)
-- [Notes on possible ](https://github.com/ecrawford-0/FireZone-testing/wiki/Running-Notes-on-possible-bugs)
+- [Notes on possible bugs/issues](https://github.com/ecrawford-0/FireZone-testing/wiki/Running-Notes-on-possible-bugs)
 
 
 ## Video tutorials
