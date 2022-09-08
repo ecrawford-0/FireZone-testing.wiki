@@ -1,4 +1,4 @@
-Welcome to the FireZone-testing wiki!
+## :fire: FireZone-testing! :fire:
 
 **Purpose:** Test the usability of FireZone and find bugs.
 Read about FireZone here: https://github.com/firezone/firezone
@@ -8,3 +8,11 @@ Deliverables:
 1. Video tutorial on setting up FireZone, configuring users, SSO integration, and demonstration showing the features work.
 
 2. Find and report any bugs to the developers Issues page
+
+
+## Documents  
+- [Deployment testing](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment)
+- [Notes on possible ](https://github.com/ecrawford-0/FireZone-testing/wiki/Running-Notes-on-possible-bugs)
+
+
+## Video tutorials
