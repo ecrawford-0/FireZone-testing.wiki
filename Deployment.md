@@ -1,6 +1,7 @@
 
 ## Deployment Testing
 
+For testing the deployment process I went through the process of installing firezone following the [deployment instructions found on firezone's website](https://docs.firezone.dev/deploy).
 ## Using the automatic script
 
 The process for installing FireZone was very easy with the use of the deployment [script](https://docs.firezone.dev/deploy).
