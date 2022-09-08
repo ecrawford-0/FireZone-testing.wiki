@@ -1,4 +1,4 @@
-## :fire: FireZone-testing! :fire:
+## :fire: FireZone Testing! :fire:
 
 **Purpose:** Test the usability of FireZone and find bugs.
 Read about FireZone here: https://github.com/firezone/firezone
