@@ -40,3 +40,53 @@ wireguard needs to be installed first
 ```
 sudo apt install wireguard
 ``` 
+
+![image](https://user-images.githubusercontent.com/61421800/189751138-de3ec59f-50e3-4c07-a376-eee84d943c91.png)
+
+Next I downloaded the relevant distribution of firezone for my machine. 
+
+```
+wget https://github.com/firezone/firezone/releases/download/0.5.7/firezone_0.5.7-ubuntu2004-x64.deb
+
+sudo dpkg -i
+```
+![image](https://user-images.githubusercontent.com/61421800/189752595-5819964a-a56a-4ebb-b530-7af8d8f37a53.png)
+
+
+The config files are next initialized. This could take a few minutes to finish running 
+```
+sudo firezone-ctl reconfigure
+``` 
+
+![image](https://user-images.githubusercontent.com/61421800/189753322-8c8ee6a6-7c70-4cd4-98d4-6ecb06dcd464.png)
+
+
+The default config files in `/etc/firezone/firezone.rb` need to be edited
+ 
+The external URL was set to be the ip of the machine
+
+![image](https://user-images.githubusercontent.com/61421800/189762575-6d1e55c7-84eb-4bde-8ecc-a13f5cd724c2.png)
+
+The email address used for issued certs was set and acme renewal was enabled.
+
+![image](https://user-images.githubusercontent.com/61421800/189763088-0d3a0f5f-24ee-405e-b6c3-a07c05197167.png)
+
+Finally firezone was reconfigured by running the following command. This time it should not take as much time to reconfigure.  
+
+```
+sudo firezone-ctl reconfigure
+```
+
+Finally an admin user was created with the following command
+```
+sudo firezone-ctl create-or-reset-admin
+```
+![image](https://user-images.githubusercontent.com/61421800/189763991-085dda11-347f-43ea-b7b8-df30f1ba9920.png)
+
+Finally log into firezone with the provided username and password 
+
+![image](https://user-images.githubusercontent.com/61421800/189764181-87acfb22-6777-4ff9-87eb-dd27afe1f5ac.png)
+
+![image](https://user-images.githubusercontent.com/61421800/189764100-d016c495-6a5b-4f14-b67c-696562ee710b.png)
+
+
