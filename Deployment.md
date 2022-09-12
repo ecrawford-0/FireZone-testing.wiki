@@ -2,6 +2,11 @@
 ## Deployment Testing
 
 For testing the deployment process I went through the process of installing firezone following the [deployment instructions found on firezone's website](https://docs.firezone.dev/deploy).
+
+- [Using the automatic script](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment/#using-the-automatic-script)
+- [Manually installing FireZone](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment/#manually-installing-firezone)
+
+
 ## Using the automatic script
 
 The process for installing FireZone was very easy with the use of the deployment [script](https://docs.firezone.dev/deploy).
@@ -25,3 +30,13 @@ Signing in worked as expected.
 
 Finally the dashboard can be accessed 
 ![image](https://user-images.githubusercontent.com/61421800/189196325-91ec6c14-da65-441a-b554-7f653ece7088.png)
+
+
+## Manually installing Firezone 
+
+I followed the manual installation guide according to FireZone's [documentation](https://docs.firezone.dev/deploy/install-server#manual-install)
+
+wireguard needs to be installed first
+```
+sudo apt install wireguard
+``` 
