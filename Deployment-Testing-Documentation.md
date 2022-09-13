@@ -3,9 +3,9 @@
 
 The following shows the steps taken for deploying FireZone. For testing the deployment process I went through the process of installing firezone following the [deployment instructions found on firezone's website](https://docs.firezone.dev/deploy).
 
-- [Installing FireZone with automatic script](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation)
-- [Installing FireZone from Debian or RedHat Repo](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#installing-from-debianredhat-repos)
-- [Installing FireZone Manually](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#manually-installing-firezone)
+- [Installing FireZone with automatic script](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#installing-firezone-with-automatic-script)
+- [Installing FireZone from Debian or RedHat Repo](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#installing-firezone-from-debian-or-redhat-repo)
+- [Installing FireZone Manually](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#installing-firezone-manually)
 
 Check out video tutorials [here](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Vidoes)
 
