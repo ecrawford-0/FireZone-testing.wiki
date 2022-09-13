@@ -61,23 +61,19 @@ sudo firezone-ctl reconfigure
 ![image](https://user-images.githubusercontent.com/61421800/189753322-8c8ee6a6-7c70-4cd4-98d4-6ecb06dcd464.png)
 
 
-The default config files in `/etc/firezone/firezone.rb` need to be edited
- 
-The external URL was set to be the ip of the machine as well as the email for the primary admin user
+The default config files in `/etc/firezone/firezone.rb` can be edited. [Here](https://docs.firezone.dev/reference/configuration-file) is FireZone's documentation of what each of the different variables are associated with. For this instance only the admins email was changed from the default 
 
-![image](https://user-images.githubusercontent.com/61421800/189782761-b57a8199-c3e8-4eac-a019-824ef8faa95f.png)
+![image](https://user-images.githubusercontent.com/61421800/189970111-3facddae-ffb9-431a-84bb-33db7b6217c4.png)
 
-The email address used for issued certs was set and acme renewal was enabled.
 
-![image](https://user-images.githubusercontent.com/61421800/189782958-62e5e260-d21a-434a-8ee3-aa3c5d729ee2.png)
 
-Finally firezone was reconfigured by running the following command. This time it should not take as much time to reconfigure.  
+After any changes are made to the config file, firezone will need to be reconfigured with the following command. Since only a small change was made the command should run much faster than during initial installation
 
 ```
 sudo firezone-ctl reconfigure
 ```
 
-Finally an admin user was created with the following command
+An admin user was created with the following command
 ```
 sudo firezone-ctl create-or-reset-admin
 ```
@@ -87,6 +83,5 @@ Finally log into firezone with the provided username and password
 
 ![image](https://user-images.githubusercontent.com/61421800/189783285-468c691c-a8dd-4a2e-9f66-b2af9f443a74.png)
 
-![image](https://user-images.githubusercontent.com/61421800/189764100-d016c495-6a5b-4f14-b67c-696562ee710b.png)
-
+![image](https://user-images.githubusercontent.com/61421800/189970886-492197f1-d917-4049-a8ff-26f468c6e53c.png)
 
