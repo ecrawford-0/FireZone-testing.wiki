@@ -3,13 +3,13 @@
 
 The following shows the steps taken for deploying FireZone. For testing the deployment process I went through the process of installing firezone following the [deployment instructions found on firezone's website](https://docs.firezone.dev/deploy).
 
-- [Installing FireZone with automatic script](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment/#using-the-automatic-script)
-- [Installing FireZone from Debian or RedHat Repo]()
-- [Installing FireZone Manually](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment/#manually-installing-firezone)
+- [Installing FireZone with automatic script](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation)
+- [Installing FireZone from Debian or RedHat Repo](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#installing-from-debianredhat-repos)
+- [Installing FireZone Manually](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation#manually-installing-firezone)
 
-Check out video tutorials [here]()
+Check out video tutorials [here](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Vidoes)
 
-## Using the automatic script
+## Installing FireZone with automatic script
 
 The process for installing FireZone was very easy with the use of the deployment [script](https://docs.firezone.dev/deploy).
 
@@ -33,7 +33,7 @@ Signing in worked as expected.
 Finally the dashboard can be accessed 
 ![image](https://user-images.githubusercontent.com/61421800/189196325-91ec6c14-da65-441a-b554-7f653ece7088.png)
 
-## Installing from Debian/RedHat Repos
+## Installing FireZone from Debian or RedHat Repo
 
 I followed the installation guide according to FireZone's [documentation](https://docs.firezone.dev/deploy/install-server#install-from-our-debian-or-redhat-repositories)
 
@@ -96,7 +96,7 @@ Finally sign into web interface
 ![image](https://user-images.githubusercontent.com/61421800/190024679-747df6ff-e2d0-40c9-8021-ac017b13bca6.png)
 
 
-## Manually installing Firezone 
+## Installing FireZone Manually
 
 I followed the manual installation guide according to FireZone's [documentation](https://docs.firezone.dev/deploy/install-server#manual-install)
 
