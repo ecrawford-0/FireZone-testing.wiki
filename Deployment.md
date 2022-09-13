@@ -63,13 +63,13 @@ sudo firezone-ctl reconfigure
 
 The default config files in `/etc/firezone/firezone.rb` need to be edited
  
-The external URL was set to be the ip of the machine
+The external URL was set to be the ip of the machine as well as the email for the primary admin user
 
-![image](https://user-images.githubusercontent.com/61421800/189762575-6d1e55c7-84eb-4bde-8ecc-a13f5cd724c2.png)
+![image](https://user-images.githubusercontent.com/61421800/189782761-b57a8199-c3e8-4eac-a019-824ef8faa95f.png)
 
 The email address used for issued certs was set and acme renewal was enabled.
 
-![image](https://user-images.githubusercontent.com/61421800/189763088-0d3a0f5f-24ee-405e-b6c3-a07c05197167.png)
+![image](https://user-images.githubusercontent.com/61421800/189782958-62e5e260-d21a-434a-8ee3-aa3c5d729ee2.png)
 
 Finally firezone was reconfigured by running the following command. This time it should not take as much time to reconfigure.  
 
@@ -81,11 +81,11 @@ Finally an admin user was created with the following command
 ```
 sudo firezone-ctl create-or-reset-admin
 ```
-![image](https://user-images.githubusercontent.com/61421800/189763991-085dda11-347f-43ea-b7b8-df30f1ba9920.png)
+![image](https://user-images.githubusercontent.com/61421800/189783141-208c9ffa-d788-4206-af82-2aaadaa5e753.png)
 
 Finally log into firezone with the provided username and password 
 
-![image](https://user-images.githubusercontent.com/61421800/189764181-87acfb22-6777-4ff9-87eb-dd27afe1f5ac.png)
+![image](https://user-images.githubusercontent.com/61421800/189783285-468c691c-a8dd-4a2e-9f66-b2af9f443a74.png)
 
 ![image](https://user-images.githubusercontent.com/61421800/189764100-d016c495-6a5b-4f14-b67c-696562ee710b.png)
 
