@@ -13,7 +13,8 @@ Deliverables:
 ## 📜 Documents 📜
 - [Deployment Testing Documentation](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Testing-Documentation)
 - [Notes on possible bugs/issues](https://github.com/ecrawford-0/FireZone-testing/wiki/Running-Notes-on-possible-bugs)
-
+- [[Users and Devices]]
+- [[Egress Rules]]
 
 ## 📹 Video tutorials 📹
 - [Deployment tutorial videos](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Vidoes) 
