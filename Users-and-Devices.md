@@ -94,5 +94,6 @@ As an admin user a device can be added for another pre-existing user. This will 
 
 ![image](https://user-images.githubusercontent.com/61421800/191637887-27f4e1e8-2b8c-41bd-966e-0d5a4276c6af.png)
 
-![image](https://user-images.githubusercontent.com/61421800/191637909-f94c8d81-de1d-48a7-b7d5-20f749322f0f.png)
+![image](https://user-images.githubusercontent.com/61421800/191805607-cac3be76-4592-445a-ae01-df75773bbf43.png)
 
+This configuration file should be saved and can then be moved to the corresponding client's machine and the setup can be finished later or via a deployment script.
