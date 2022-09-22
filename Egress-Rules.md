@@ -2,6 +2,9 @@
 
 As a FireZone admin user egress rules can be created to control which IP addresses are allowed and which IPs are denied. 
 
+- [ Adding an IP to a list]()
+- [ Rule Priority]()
+
 ## Adding an IP to a list
 
 Navigate to the Rules page located on the left sidebar
@@ -19,6 +22,8 @@ Rules can be set for specific users. The following rule will deny all traffic fo
 When the test@test.com user tries to make any outbound connections they will be blocked. 
 
 ![image](https://user-images.githubusercontent.com/61421800/191801983-e732277c-20d5-437e-b8e8-d134801b1b8c.png)
+
+## Rule Priority
 
 IPs on the Allowlist are applied after IPs on the Denylist. The `test@test.com` user is denied from everything, but since there a rule to allow that user to access 8.8.8.8, it will be allowed to access that ip address.
 
