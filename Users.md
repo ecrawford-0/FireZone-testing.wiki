@@ -33,13 +33,17 @@ The first time after a new user signs in they will be prompted to add a correspo
 
 When selecting the button `Add Device` it will create a popup with information to add a new device. Click `Generate Configuration` after checking that all the fields are appropriate 
 
-![image](https://user-images.githubusercontent.com/61421800/191632297-92b64d3c-ccd5-41dd-b63e-7a03b83f3138.png)
+![image](https://user-images.githubusercontent.com/61421800/191635643-15d58ef4-bf86-40c8-a561-4fb0852a9ebb.png)
 
-The device will be added, and wireguard will need to be installed on the new user's device. The wireguard configuration for the user will also be generated at this time. Make sure to save the configuration file 
+Make sure that the Server Endpoint which is the ip address of the firezone server is appropriate
 
-![image](https://user-images.githubusercontent.com/61421800/191632384-d7416039-f232-4ed1-9330-4e19830ce181.png)
+![image](https://user-images.githubusercontent.com/61421800/191635581-ffb9107f-8cb2-49d1-b855-fcc6e9c9f9c5.png)
 
-![image](https://user-images.githubusercontent.com/61421800/191632600-9c5679ac-0cae-46d5-840c-a268bfff11d5.png)
+The device will be added, and wireguard will need to be installed on the new user's device. The wireguard configuration for the user will also be generated at this time. Make sure to click the button to save the configuration file 
+
+![image](https://user-images.githubusercontent.com/61421800/191635760-df2dfe77-87ef-46d2-9a18-4a6c87d16db4.png)
+
+![image](https://user-images.githubusercontent.com/61421800/191636241-0df28752-cb51-4934-8138-268c1f2d0f6b.png)
 
 ## Connecting to FireZone's vpn as a client 
 
@@ -57,17 +61,21 @@ Next use the following syntax to import the wireguard configuration file using `
 ```
 sudo nmcli connection import type wireguard file [/path/to/configuration.conf]
 ```
-![image](https://user-images.githubusercontent.com/61421800/191634087-95464353-7e8c-4dc9-bae7-ebecdd441af3.png)
+
+![image](https://user-images.githubusercontent.com/61421800/191636276-b8c49ef2-2473-4007-9bd5-1a003af4c0fa.png)
+
 
 To connect to the vpn use the following syntax
 ```
-nmcli connection up [name of vpn connection]
+sudo nmcli connection up [name of vpn connection]
 ```
+
+![image](https://user-images.githubusercontent.com/61421800/191636352-cac0ca3e-ba03-47b0-932a-e756cef97840.png)
+
 
 Use the following command to verify that the vpn connection is activated
 ```
 ip a
 ```
 
-![image](https://user-images.githubusercontent.com/61421800/191634324-55b8c0d4-8603-4cd7-bf3d-4bcbba9069c3.png)
-
+![image](https://user-images.githubusercontent.com/61421800/191636375-6456425e-7117-4f5a-b7e6-dcbdce211392.png)
