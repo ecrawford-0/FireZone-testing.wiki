@@ -2,7 +2,10 @@
 
 Besides the admin user which is created when firezone is setup, all other users can be created and managed via the web gui. 
 
-## Creating user
+- [Creating a User]()
+- [Signing in as new user and adding a corresponding device]()
+- [Connecting to FireZone's VPN]()
+## Creating a User
 
 Creating a user is very easy. Simply select the `add user` button when signed in as the admin user
 
@@ -45,7 +48,7 @@ The device will be added, and wireguard will need to be installed on the new use
 
 ![image](https://user-images.githubusercontent.com/61421800/191636241-0df28752-cb51-4934-8138-268c1f2d0f6b.png)
 
-## Connecting to FireZone's vpn as a client 
+## Connecting to FireZone's VPN
 
 To connect to FireZone's client wireguard needs to be installed first. Follow the [instructions](https://docs.firezone.dev/user-guides/client-instructions) from FireZone's documentation.
 
