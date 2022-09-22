@@ -82,3 +82,17 @@ ip a
 ```
 
 ![image](https://user-images.githubusercontent.com/61421800/191636375-6456425e-7117-4f5a-b7e6-dcbdce211392.png)
+
+
+## Adding a Device
+
+As an admin user a device can be added for another pre-existing user. This will generate the same popup menu for configuring the wireguard file. 
+
+![image](https://user-images.githubusercontent.com/61421800/191637786-ba2ed505-6d77-4717-a961-445ce9d1781e.png)
+
+![image](https://user-images.githubusercontent.com/61421800/191637866-5b795e81-f3d3-4cda-92a3-9260c12368d7.png)
+
+![image](https://user-images.githubusercontent.com/61421800/191637887-27f4e1e8-2b8c-41bd-966e-0d5a4276c6af.png)
+
+![image](https://user-images.githubusercontent.com/61421800/191637909-f94c8d81-de1d-48a7-b7d5-20f749322f0f.png)
+
