@@ -1,11 +1,17 @@
 ## Introduction
 
-As a FireZone admin user egress rules can be created to control which IP addresses are allowed and which IPs are denied. 
+As a FireZone admin user egress rules can be created to control which IP addresses are allowed and which IPs are denied. The following demonstrates how to add egress rules and varies testing to figure how the egress rules function in relation to the users and devices connected. 
 
+[Tutorials]()
 - [ Adding an IP to a list]()
-- [ Rule Priority]()
 
-# Tutorial
+[Testing]()
+- [Rule Priority]()
+- [having multiple wireguard VPN connections active at once]()
+- [Behaviour between Users, Devices, and egress rules]()
+  - [Staying connected to wireguard VPN and signed out of FireZone web gui]()
+  - [Disconnecting from wireguard VPN and staying signed into FireZone web gui ]()
+# Tutorials
 ## Adding an IP to a list
 
 Navigate to the Rules page located on the left sidebar
@@ -26,18 +32,39 @@ When the test@test.com user tries to make any outbound connections they will be 
 # Testing
 ## Rule Priority
 
+The following tests were conducted with the `test@test.com user`. This user's wireguard connection is called `normal-context`
+
+![image](https://user-images.githubusercontent.com/61421800/192551960-5bf9a39b-9aaa-44bd-94f3-5931c1875e92.png)
+
 IPs on the Allowlist are applied after IPs on the Denylist. The `test@test.com` user is denied from everything, but since there a rule to allow that user to access 8.8.8.8, it will be allowed to access that ip address.
 
 ![image](https://user-images.githubusercontent.com/61421800/191802780-3bd4aa35-1702-4b25-a27a-e496f53771e7.png)
 
 ![image](https://user-images.githubusercontent.com/61421800/191802935-e678c93b-6786-4b68-a2ef-b703e1ed69ab.png)
 
+Test 2 has everything allowed, but the 8.8.8.8 is denied for `test@test.com` user 
+
+![image](https://user-images.githubusercontent.com/61421800/192552468-6f99fcd8-e7f5-49d9-a088-ad2d01208c40.png)
+
+![image](https://user-images.githubusercontent.com/61421800/192553187-b9fb2eaa-6f4d-47a7-aa0a-c016a7e62c03.png)
+
+Test #3 - having the same IP in the Allow and Deny lists
+
+![image](https://user-images.githubusercontent.com/61421800/192553986-942c209b-60b5-42ed-aaf4-97d37e6c1457.png)
+
+![image](https://user-images.githubusercontent.com/61421800/192554103-e83fb00c-6017-4dba-8b23-501f71f2c76a.png)
+
 
 ## Having multiple connections on a single machine
 
-It is possible to have multiple wiregaurd VPN connections to the FireZone server.
+It is possible to have multiple wireguard VPN connections to the FireZone server.
 
 ![image](https://user-images.githubusercontent.com/61421800/192388014-e5d83d5a-eb95-415f-bfd1-bf73208809a6.png)
+
+
+
+
+--- possibly delete ---
 
 Even when a user is not actively logged in their VPN connections will still be active. Viewing the Devices tab on the admin gui reflects the VPN connections are active. 
 
@@ -49,13 +76,16 @@ The firewall rules will also apply to connections regardless of if the user is s
 
 ![image](https://user-images.githubusercontent.com/61421800/192389191-038b6bca-a297-4901-8362-35c87c91185f.png)
 
+
+--- possibly delete ---
+
 # Behaviour between Users and Devices
 
 ### logging out of the user while having the wireguard connection active
 
 All devices need to have a corresponding user associated with them during creation. Although after the wireguard connection is setup and activated the VPN session will be still activated regardless of if the user is signed in. 
 
-The screenshot below shows the account information for tes2@demo.com. This account was not signed in prior,the VPN connection was created and active prior to account sign in.
+The screenshot below shows the account information for `test2@demo.com`. This account was not signed in prior,the VPN connection was created and active prior to account sign in.
 
 ![image](https://user-images.githubusercontent.com/61421800/192389765-98bb19a5-decb-432b-98d5-1655a2d7f882.png)
 
