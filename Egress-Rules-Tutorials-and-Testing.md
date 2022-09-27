@@ -57,27 +57,44 @@ Test #3 - having the same IP in the Allow and Deny lists
 
 ## Having multiple connections on a single machine
 
+The following tests are conducted with the user `test3@test3.com` with the corresponding wireguard connection named `elementary-54DB`.
+
+![image](https://user-images.githubusercontent.com/61421800/192644930-997224fa-d989-4db2-857c-3a6a57fdcafa.png)
+
+And the user `test2@demo.com` with the corresponding wireguard connection named `spherical-dad`.
+
+![image](https://user-images.githubusercontent.com/61421800/192645306-80852a84-d4db-4189-8b87-435af5ef7fef.png)
+
+
 It is possible to have multiple wireguard VPN connections to the FireZone server.
 
 ![image](https://user-images.githubusercontent.com/61421800/192388014-e5d83d5a-eb95-415f-bfd1-bf73208809a6.png)
 
+It's also possible to be logged into both users from the same machine at the same time via the web gui.
 
+![image](https://user-images.githubusercontent.com/61421800/192646257-a04b8f79-0b9a-44a5-bfd3-6fcf022ff823.png)
 
+The next test the `test2@demo.com` user was allowed access to `8.8.8.8` whereas the `test3@test3.com` was denied access to `8.8.8.8`
 
---- possibly delete ---
+![image](https://user-images.githubusercontent.com/61421800/192647665-d911b44a-16a9-4a4a-a69a-7f96961d77b9.png)
 
-Even when a user is not actively logged in their VPN connections will still be active. Viewing the Devices tab on the admin gui reflects the VPN connections are active. 
+This will result in the machine not being able to ping 8.8.8.8
 
-![image](https://user-images.githubusercontent.com/61421800/192388554-7ee56d0d-ecd6-437c-bce2-1adb4baf6add.png)
+![image](https://user-images.githubusercontent.com/61421800/192647787-774668bc-db0a-45fe-945c-a0cfe78ac744.png)
 
-The firewall rules will also apply to connections regardless of if the user is signed in or not
+The next test the `test2@demo.com` user was denied access to `8.8.8.8` whereas the `test3@test3.com` was allowed access to `8.8.8.8`
 
-![image](https://user-images.githubusercontent.com/61421800/192389017-cfbf8dc2-dd56-4f64-873f-48536d386e18.png)
+![image](https://user-images.githubusercontent.com/61421800/192650745-62260dca-8875-42fa-b1bc-a3ead06d984f.png)
 
-![image](https://user-images.githubusercontent.com/61421800/192389191-038b6bca-a297-4901-8362-35c87c91185f.png)
+This will result in the machine being able to ping 8.8.8.8
 
+![image](https://user-images.githubusercontent.com/61421800/192650776-e920f046-e339-4e5f-bedf-6e51f196c596.png)
 
---- possibly delete ---
+These two tests suggest that the `test3@test3.com` account has a higher priority than the `demo2@demo.com`. The `test3@test3.com` account was created before the `demo2@demo.com` account. 
+
+![image](https://user-images.githubusercontent.com/61421800/192651865-36059829-d3a7-45dc-a099-a2cdf8a3efc7.png)
+
+Using `nmcli` to view the wireguard connections, the `elementary-54DB` connection which is associated with the `test3@test3.com` account comes before the `spherical-dad` connection which is associated with the `demo2@demo.com` account.
 
 # Behaviour between Users and Devices
 
