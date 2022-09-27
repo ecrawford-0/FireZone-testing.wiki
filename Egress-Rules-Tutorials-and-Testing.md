@@ -90,11 +90,14 @@ This will result in the machine being able to ping 8.8.8.8
 
 ![image](https://user-images.githubusercontent.com/61421800/192650776-e920f046-e339-4e5f-bedf-6e51f196c596.png)
 
-These two tests suggest that the `test3@test3.com` account has a higher priority than the `demo2@demo.com`. The `test3@test3.com` account was created before the `demo2@demo.com` account. 
+These two tests suggests that the `test3@test3.com` account has a higher priority than the `demo2@demo.com`. The `test3@test3.com` account was created before the `demo2@demo.com` account. Or that the wireguard connection `elementary-54DB` has a higher priority than the `spherical-dad` connection.
 
 ![image](https://user-images.githubusercontent.com/61421800/192651865-36059829-d3a7-45dc-a099-a2cdf8a3efc7.png)
 
 Using `nmcli` to view the wireguard connections, the `elementary-54DB` connection which is associated with the `test3@test3.com` account comes before the `spherical-dad` connection which is associated with the `demo2@demo.com` account.
+
+![image](https://user-images.githubusercontent.com/61421800/192652685-63e347b3-0fd9-4ad4-8e4b-7fb748a94e4f.png)
+
 
 # Behaviour between Users and Devices
 
