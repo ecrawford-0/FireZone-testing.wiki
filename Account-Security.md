@@ -1,8 +1,8 @@
 ## Introduction
 The following will include documentation and testing related to account security.w
-- [MFA]()
+- [Setting up MFA]()
 
-## MFA
+## Setting up MFA
 
 FireZone allows for any user to add an MFA method such as a Time-based One-Time Password. MFA can be added to any account, first sign in as a user. The `test3@test3.com` was used testing purposes.  
 
