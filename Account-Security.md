@@ -33,3 +33,10 @@ Finally enter the generated code on the authenticator app and confirm to save th
 It should show the MFA method added 
 
 ![image](https://user-images.githubusercontent.com/61421800/194082140-66d53cd6-9b2b-4c4a-ba06-ad7a7226a345.png)
+
+When signing back into the account it will prompt for the user to enter the code 
+
+![image](https://user-images.githubusercontent.com/61421800/194082630-c4484e58-b451-4176-893b-8a85c2c34233.png)
+
+![image](https://user-images.githubusercontent.com/61421800/194082668-4e44e9b1-ef89-461e-98c0-ee06a5ec36e1.png)
+
