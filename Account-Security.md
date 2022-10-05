@@ -1,7 +1,7 @@
 ## Introduction
-The following will include documentation and testing related to account security.w
-- [Setting up MFA]()
-
+The following will include documentation and testing related to account security.
+- [Setting up MFA](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-mfa)
+- [Testing MFA with multiple methods](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-mfa-with-multiple-mfa-methods)
 ## Setting up MFA
 
 FireZone allows for any user to add an MFA method such as a Time-based One-Time Password. MFA can be added to any account, first sign in as a user. The `test3@test3.com` was used testing purposes.  
@@ -39,4 +39,22 @@ When signing back into the account it will prompt for the user to enter the code
 ![image](https://user-images.githubusercontent.com/61421800/194082630-c4484e58-b451-4176-893b-8a85c2c34233.png)
 
 ![image](https://user-images.githubusercontent.com/61421800/194082668-4e44e9b1-ef89-461e-98c0-ee06a5ec36e1.png)
+
+## Testing MFA with multiple MFA methods 
+
+For the account there are options to add more MFA methods even after an MFA method was setup
+
+![image](https://user-images.githubusercontent.com/61421800/194088362-662f8ab8-afa6-4268-83e3-3667ed955c06.png)
+
+Another MFA method was added to be used with the lastpass authenticator 
+
+![image](https://user-images.githubusercontent.com/61421800/194088537-b15ed98a-1d60-4900-8977-466d0afeaca7.png)
+
+![image](https://user-images.githubusercontent.com/61421800/194088854-b2e4d351-24c9-4964-8dee-7ba02c0577cf.png)
+
+![image](https://user-images.githubusercontent.com/61421800/194089195-81aed9e3-a54e-4606-8bab-8fb32a59c7c8.png)
+
+When logging back in it will want to use the generated code from the most recently added MFA method. By clicking `Other authenticators` it allows the user to select which authenticator they want to use  
+
+![image](https://user-images.githubusercontent.com/61421800/194090145-6c9632a2-fc5f-42ad-a2a4-3958d0a4e0d5.png)
 
