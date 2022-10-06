@@ -15,7 +15,7 @@ Deliverables:
 - [Notes on possible bugs/issues](https://github.com/ecrawford-0/FireZone-testing/wiki/Running-Notes-on-possible-bugs)
 - [[Users and Devices]]
 - [[Egress Rules Tutorials and Testing]]
-
+- [[Account Security]]
 ## 📹 Video tutorials 📹
 - [Deployment tutorial videos](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Vidoes) 
 - [[Users and Devices videos]]
