@@ -1,5 +1,5 @@
 ## Introduction
-The following will include documentation and testing related to account security.
+The following will include documentation for MFA, unprivileged device configuration and management, and account timeouts.
 - [Setting up MFA](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-mfa)
 - [Testing MFA with multiple methods](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-mfa-with-multiple-mfa-methods)
 - [Allowing unprivileged device management and configuration](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#allowing-unprivileged-device-management-and-configuration)
@@ -76,6 +76,8 @@ By default unprivileged users are allowed to configure and manage devices. This 
 
 
 ## Testing Unprivileged device management and configuration
+
+Two tests were conducted to see what happens after unprivileged device management and configuration is not allowed anymore. 
 
 ### Testing what happens using pre-existing user and device
 In this test the user `test@demo.com`
