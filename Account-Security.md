@@ -62,6 +62,38 @@ When logging back in it will want to use the generated code from the most recent
 
 ![image](https://user-images.githubusercontent.com/61421800/194090145-6c9632a2-fc5f-42ad-a2a4-3958d0a4e0d5.png)
 
+## Allowing Unprivileged device management and configuration
+
+By default unprivileged users are allowed to configure and manage devices. This may not be ideal depending on the company so it would be best to not allow users to configure and manage the wireguard devices. To stop this from happening simply turn the slider off for `Allow unprivileged device management` and `Allow unprivileged device configuration`
+
+
+![image](https://user-images.githubusercontent.com/61421800/195222223-c688043f-85b5-4edd-a0df-361294d9ac7f.png)
+
+
+
+## Testing Unprivileged device management and configuration
+
+Before unprivileged device management and configuration were turned off, users are able to delete devices and create new devices
+
+![image](https://user-images.githubusercontent.com/61421800/195223695-2b9d1243-0029-430a-81d2-3d8ed4a28e9d.png)
+
+![image](https://user-images.githubusercontent.com/61421800/195223805-1c46604d-e1ed-45de-b865-7dc2dab078ce.png)
+
+After turning off unprivileged device management and configuration, users can't delete devices or create new ones. 
+
+![image](https://user-images.githubusercontent.com/61421800/195224812-be814121-0b0a-4d29-a1b4-aba194875648.png)
+
+![image](https://user-images.githubusercontent.com/61421800/195224761-49420912-6e6f-4a0e-a7c4-c41d154d9fd5.png)
+
+
+However if the user adds `/new` to the URL the prompt to add a new device comes up, but the user can't enter the network configuration 
+
+![image](https://user-images.githubusercontent.com/61421800/195225550-62875ed6-4d2e-4747-8a41-08f2f6ee5406.png)
+
+If a user tries to go through and try create the device, the action will not go through and a banner saying unauthorized pops up 
+
+![image](https://user-images.githubusercontent.com/61421800/195224716-9cdd16cd-56f7-4b2a-a131-e2d646ddecc2.png)
+
 ## Setting up Account Timeout 
 One of the options is to require authentication for VPN sessions. By default this option is not turned on 
 
@@ -87,5 +119,8 @@ The authentication timeout was set to 1 hour
 
 ![image](https://user-images.githubusercontent.com/61421800/195221316-bee2732f-e580-40d3-b091-516846c0e79d.png)
 
-After turning this on, the `test3@test3.com` user was not prompted to enter their password again on the web gui, and the deny rule was still in effect.
+After turning this on, the `test3@test3.com` user was not prompted to enter their password again on the web gui, and the deny rule was still in effect. After checking the `my account` section, it said the VPN session would expire 1 hour from when the user was signed in.
+
+![image](https://user-images.githubusercontent.com/61421800/195223071-e1eaa8e2-717c-407c-ae57-7f46104c4ee0.png)
+
 
