@@ -2,6 +2,10 @@
 The following will include documentation and testing related to account security.
 - [Setting up MFA](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-mfa)
 - [Testing MFA with multiple methods](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-mfa-with-multiple-mfa-methods)
+- [Setting up authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/_edit#setting-up-account-timeout)
+- [Testing authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/_edit#testing-account-timeout)
+  
+
 ## Setting up MFA
 
 FireZone allows for any user to add an MFA method such as a Time-based One-Time Password. MFA can be added to any account, first sign in as a user. The `test3@test3.com` was used testing purposes.  
@@ -57,4 +61,31 @@ Another MFA method was added to be used with the lastpass authenticator
 When logging back in it will want to use the generated code from the most recently added MFA method. By clicking `Other authenticators` it allows the user to select which authenticator they want to use  
 
 ![image](https://user-images.githubusercontent.com/61421800/194090145-6c9632a2-fc5f-42ad-a2a4-3958d0a4e0d5.png)
+
+## Setting up Account Timeout 
+One of the options is to require authentication for VPN sessions. By default this option is not turned on 
+
+![image](https://user-images.githubusercontent.com/61421800/195219674-08170da0-b50c-430b-af96-838370d5ad25.png)
+
+The options are to require authentication once, every hour, every day, every week, every 30 days, or every 90 days.
+
+![image](https://user-images.githubusercontent.com/61421800/195219934-b194640e-58bc-43a2-859d-fc334d0e6000.png)
+
+## Testing Account Timeout
+
+For the following test, the user `test3@test3.com` was used with the corresponding VPN connection named `elementary-54DB` was used. 
+
+![image](https://user-images.githubusercontent.com/61421800/195220577-06edca02-02f6-4ae4-9d83-4460f2a236e8.png)
+
+A deny rule of `8.8.8.8` for the `test3@test3.com` user was created to also test how egress rules are impacted.
+
+![image](https://user-images.githubusercontent.com/61421800/195221069-53659567-9188-484f-9dae-43ee8a975ee0.png)
+
+![image](https://user-images.githubusercontent.com/61421800/195221473-bc59aeeb-3083-4980-ad20-5f46fa78f889.png)
+
+The authentication timeout was set to 1 hour 
+
+![image](https://user-images.githubusercontent.com/61421800/195221316-bee2732f-e580-40d3-b091-516846c0e79d.png)
+
+After turning this on, the `test3@test3.com` user was not prompted to enter their password again on the web gui, and the deny rule was still in effect.
 
