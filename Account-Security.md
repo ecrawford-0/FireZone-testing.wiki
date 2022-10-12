@@ -123,4 +123,11 @@ After turning this on, the `test3@test3.com` user was not prompted to enter thei
 
 ![image](https://user-images.githubusercontent.com/61421800/195223071-e1eaa8e2-717c-407c-ae57-7f46104c4ee0.png)
 
+After waiting for the VPN session to expire, it will not log the user out of the session, but will say the session has expired.
+
+Checking the device settings the time of last handshake matches up to when the session expired.
+
+Although the firewall rules will still apply regardless of if the VPN session expired or not.
+
+![image](https://user-images.githubusercontent.com/61421800/195226304-0dc94c6b-3bc1-4593-93e1-e1988d8919ed.png)
 
