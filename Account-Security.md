@@ -2,6 +2,10 @@
 The following will include documentation and testing related to account security.
 - [Setting up MFA](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-mfa)
 - [Testing MFA with multiple methods](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-mfa-with-multiple-mfa-methods)
+- [Allowing unprivileged device management and configuration](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#allowing-unprivileged-device-management-and-configuration)
+- [Testing Unprivileged device management and configuration](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-unprivileged-device-management-and-configuration)
+  - [Testing what happens when using a pre-existing user and device](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-what-happens-using-pre-existing-user-and-device)
+  - [Testing what happens when a new user is created](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-what-happens-when-a-new-user-is-created)
 - [Setting up authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-account-timeout)
 - [Testing authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-account-timeout)
   
@@ -73,6 +77,9 @@ By default unprivileged users are allowed to configure and manage devices. This 
 
 ## Testing Unprivileged device management and configuration
 
+### Testing what happens using pre-existing user and device
+In this test the user `test@demo.com`
+
 Before unprivileged device management and configuration were turned off, users are able to delete devices and create new devices
 
 ![image](https://user-images.githubusercontent.com/61421800/195223695-2b9d1243-0029-430a-81d2-3d8ed4a28e9d.png)
@@ -93,6 +100,18 @@ However if the user adds `/new` to the URL the prompt to add a new device comes 
 If a user tries to go through and try create the device, the action will not go through and a banner saying unauthorized pops up 
 
 ![image](https://user-images.githubusercontent.com/61421800/195224716-9cdd16cd-56f7-4b2a-a131-e2d646ddecc2.png)
+
+
+### Testing what happens when a new user is created
+
+In the following test a new user was created via the admin panel called `unpri@account.com`. 
+
+![image](https://user-images.githubusercontent.com/61421800/195364427-39a01a59-25bb-4f5e-b971-20f3f0834b8f.png)
+
+Logging into as the new user they will not be prompted to create a new device and the screen is exactly the same as logging in with a pre-existing user
+
+![image](https://user-images.githubusercontent.com/61421800/195365185-42b31e5f-3844-406a-97c6-7d5e39f9ce2c.png)
+
 
 ## Setting up Account Timeout 
 One of the options is to require authentication for VPN sessions. By default this option is not turned on 
@@ -126,6 +145,13 @@ After turning this on, the `test3@test3.com` user was not prompted to enter thei
 After waiting for the VPN session to expire, it will not log the user out of the session, but will say the session has expired.
 
 Checking the device settings the time of last handshake matches up to when the session expired.
+
+![image](https://user-images.githubusercontent.com/61421800/195360728-a79b6116-9822-46f1-8a4b-4ab8b74d4ec4.png)
+
+On the admin panel it will also show if the VPN connections are expired or not 
+
+![image](https://user-images.githubusercontent.com/61421800/195363818-84cbaa8b-ff61-4765-be59-845777f6f5bc.png)
+
 
 Although the firewall rules will still apply regardless of if the VPN session expired or not.
 
