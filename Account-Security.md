@@ -2,8 +2,8 @@
 The following will include documentation and testing related to account security.
 - [Setting up MFA](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-mfa)
 - [Testing MFA with multiple methods](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-mfa-with-multiple-mfa-methods)
-- [Setting up authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/_edit#setting-up-account-timeout)
-- [Testing authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/_edit#testing-account-timeout)
+- [Setting up authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#setting-up-account-timeout)
+- [Testing authentication for VPN sessions](https://github.com/ecrawford-0/FireZone-testing/wiki/Account-Security/#testing-account-timeout)
   
 
 ## Setting up MFA
