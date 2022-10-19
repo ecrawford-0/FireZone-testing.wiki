@@ -9,6 +9,9 @@ The following will test the different use cases Firezone promotes which include:
 ## Configuring Split Tunnel VPN
 In this configuration certain IPs can be routed through the VPN server while other IPS won't be routed through the VPN.
 
+To configure a split tunnel go to Defaults Section under Settings
+
+![image](https://user-images.githubusercontent.com/61421800/196824587-b2586cfb-8fac-4fa0-980a-ccecb19a5b42.png)
 
 ## Configuring Reverse Tunnel
 In this configuration 
