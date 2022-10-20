@@ -44,6 +44,43 @@ Then the `192.168.10.13` machine will still not be able to connect
 
 _From further testing conducted it appears that trying to update pre-existing wireguard connections yields inconsistent results...More testing will be done to determine if the best course of action would be to create completely new wireguard connections after the split-tunnel has been setup._
 ## Configuring Reverse Tunnel
-In this configuration 
+In this configuration this will allow 2 peers connected to firezone to communicate with each other. 
+
+ For this short tutorial/testing new users named `deviceA@A.com` and `deviceB@B.com` were created. Device A will have the ip address of `10.3.2.10/32` and Device B will have the ip address of `10.3.2.11/32`
+![image](https://user-images.githubusercontent.com/61421800/197056359-0e7d0fc3-8628-4c8a-96ba-bf18d9e16564.png)
+
+The wireguard connection for device A was created. The Allowed IP was set to be `10.3.2.11/32` which will be the IP address of device B.
+
+![image](https://user-images.githubusercontent.com/61421800/197059214-974fb6d2-3d9f-458d-a445-41cb20d5ee75.png)
+
+Persistent keepalive was set to be 25 
+
+![image](https://user-images.githubusercontent.com/61421800/197057066-829a9f5f-7490-404d-adab-a03d828f991b.png)
+
+Finally the Tunnel IPv4 Address was set to be `10.3.2.10`
+
+![image](https://user-images.githubusercontent.com/61421800/197057864-1f246457-7aaf-4585-af96-6807ab055843.png)
+
+Next device B needs to be configured. the Allowed IP  was set to be `10.3.2.10/32`
+
+![image](https://user-images.githubusercontent.com/61421800/197058782-cbc47320-75b5-455e-b77a-a5d99f2fbfdf.png)
+
+Persistent keepalive was to 25 and Tunnel IPv4 address was set to `10.3.2.11`
+
+![image](https://user-images.githubusercontent.com/61421800/197059083-d434132f-6ec7-4998-98d0-71ad3044e24e.png)
+
+
+Both of the wireguard connections were added and activated on both corresponding devices and could communicate with each other
+
+![image](https://user-images.githubusercontent.com/61421800/197060650-01392117-439f-4fce-8b95-a581a8f95235.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197060821-a8c6a398-4a74-4048-8fad-e0217397442d.png)
+
+Since firezone is being used as a tunnel, neither can interact with firezone's IP or other devices connected to firezone, instead there will be a TTL exceeded message.
+
+![image](https://user-images.githubusercontent.com/61421800/197061540-362ea6ff-e23d-4ed1-8ac5-9fb1c787ed82.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197061586-165eaf08-985d-405a-91e7-1878bacffea5.png)
+
 
 ## Configuring NAT Gateway
