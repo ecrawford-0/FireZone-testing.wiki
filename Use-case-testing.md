@@ -11,8 +11,13 @@ In this configuration certain IPs can be routed through the VPN server while oth
 
 To configure a split tunnel go to Defaults Section under Settings
 
-![image](https://user-images.githubusercontent.com/61421800/196824587-b2586cfb-8fac-4fa0-980a-ccecb19a5b42.png)
+![image](https://user-images.githubusercontent.com/61421800/196826817-22d2d8e9-2712-4be9-93ed-89c2d0e60719.png)
 
+Then scroll to the bottom and save the changes
+
+![image](https://user-images.githubusercontent.com/61421800/196826751-baaa3ad1-78c5-4593-9aa4-e27b52aa5b88.png)
+
+All Wireguard configurations will need to be regenerated for the split tunnel configuration to go into effect. 
 ## Configuring Reverse Tunnel
 In this configuration 
 
