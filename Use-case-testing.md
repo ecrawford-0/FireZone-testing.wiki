@@ -84,3 +84,15 @@ Since firezone is being used as a tunnel, neither can interact with firezone's I
 
 
 ## Configuring NAT Gateway
+
+In the following example FireZone was setup on a google cloud vm, and was utilized as a NAT gateway so that all the machines connected to FireZone would have the public IP address of the firezone machine.
+
+The IP address of the machine was `34.170.114.2`
+
+![image](https://user-images.githubusercontent.com/61421800/197665337-f0fa0c26-3f8d-4b35-ad22-ba6a8dc3993e.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197665682-a32334da-d406-4853-bccd-ffdccde70c75.png)
+
+
+
+
