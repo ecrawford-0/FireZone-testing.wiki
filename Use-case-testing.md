@@ -94,5 +94,17 @@ The IP address of the machine was `34.170.114.2`
 ![image](https://user-images.githubusercontent.com/61421800/197665682-a32334da-d406-4853-bccd-ffdccde70c75.png)
 
 
+Next a user was added created
+
+![image](https://user-images.githubusercontent.com/61421800/197802904-4050f02c-ded5-45f1-8260-7481ced85258.png)
+
+The device was created 
+
+![image](https://user-images.githubusercontent.com/61421800/197803394-9d0c863d-1db9-4200-b5bf-a247b299beb3.png)
+
+The wiregaurd VPN was enabled, but can not reach the VPN server.
+
+![image](https://user-images.githubusercontent.com/61421800/197804036-e39b525a-d0ea-4b9c-93b3-4ea86fba61a2.png)
+
 
 
