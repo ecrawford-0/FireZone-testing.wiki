@@ -7,12 +7,11 @@ The following will test the different use cases Firezone promotes which include:
 - [Configuring NAT Gateway](https://github.com/ecrawford-0/FireZone-testing/wiki/Use-case-testing/#configuring-nat-gateway)
 
 ## Configuring and Testing Split Tunnel VPN
-In this configuration certain IPs can be routed through the VPN server while other IPS won't be routed through the VPN.
+In this configuration it will allow only certain IPs to be accessible when connected to the VPN. 
 
 To configure a split tunnel go to Defaults Section under Settings
 
-![image](https://user-images.githubusercontent.com/61421800/196826817-22d2d8e9-2712-4be9-93ed-89c2d0e60719.png)
-
+![image](https://user-images.githubusercontent.com/61421800/197926293-3590b800-8732-42b2-aec9-737163c42a57.png)
 Then scroll to the bottom and save the changes
 
 ![image](https://user-images.githubusercontent.com/61421800/196826751-baaa3ad1-78c5-4593-9aa4-e27b52aa5b88.png)
@@ -43,7 +42,33 @@ Then the `192.168.10.13` machine will still not be able to connect
 ![image](https://user-images.githubusercontent.com/61421800/196995706-382811dd-f241-4c5a-bb15-41c66211ea62.png)
 
 _From further testing conducted it appears that trying to update pre-existing wireguard connections yields inconsistent results...More testing will be done to determine if the best course of action would be to create completely new wireguard connections after the split-tunnel has been setup._
+
+In the following test 2 machines were used:
+- machine A
+  - related user: deviceA@A.com
+  - related ip address: 192.168.10.13
+
+- machine B
+  - related user: deviceB@B.com
+
+As an admin user `192.168.10.12/24` was allowed and saved.
+
+![image](https://user-images.githubusercontent.com/61421800/197913956-6ddd5ba4-f473-4aee-b5ff-368877c31bd1.png)
+
+On Machine A, logged in as deviceA@A.com, a new device was created. This would only allow 192.168.10.12 to connect to the firezone server.
+
+![image](https://user-images.githubusercontent.com/61421800/197914110-f36e66ab-f3ba-49d6-8437-1e96b070bee6.png)
+
+
+On Machine B, logged in as deviceB@B.com, a new device was created. This would only allow 192.168.10.12 to connect to the firezone server.
+
+![image](https://user-images.githubusercontent.com/61421800/197905034-e496d7aa-b221-4c5d-a8ad-3d84d8f2b0ff.png)
+
+
+
 ## Configuring Reverse Tunnel
+
+### General Case - node to node
 In this configuration this will allow 2 peers connected to firezone to communicate with each other. 
 
  For this short tutorial/testing new users named `deviceA@A.com` and `deviceB@B.com` were created. Device A will have the ip address of `10.3.2.10/32` and Device B will have the ip address of `10.3.2.11/32`
@@ -81,6 +106,42 @@ Since firezone is being used as a tunnel, neither can interact with firezone's I
 ![image](https://user-images.githubusercontent.com/61421800/197061540-362ea6ff-e23d-4ed1-8ac5-9fb1c787ed82.png)
 
 ![image](https://user-images.githubusercontent.com/61421800/197061586-165eaf08-985d-405a-91e7-1878bacffea5.png)
+
+### Admin case - one to many nodes
+In this configuration one node can access multiple nodes. In this case an admin can access machine A and machine B. The admin's machine tunneled IP address will be `10.3.2.15`, machine A's tunneled IP address will be `10.3.2.16`, and machine B's tunneled IP address will be `10.3.2.17`.
+
+First a new device for the admin user is created. The Allowed IPs are set to be `10.3.2.16/32, 10.3.2.17/32`.  
+
+![image](https://user-images.githubusercontent.com/61421800/197922810-01541e10-2497-40c4-84d2-0a7c4a86a2da.png)
+
+The Tunnel IPv4 address is set to be `10.3.2.15`
+
+![image](https://user-images.githubusercontent.com/61421800/197922526-24a4568c-10af-435d-a564-5166c2cbd708.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197924548-da6011e5-56f8-44fb-a8e4-ba3a76a98cd3.png)
+
+Next on machine A a new device was created.
+
+![image](https://user-images.githubusercontent.com/61421800/197924385-85167e9f-b55f-4782-9ed3-beecfed0c144.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197925260-c9bc6d74-157c-41aa-abea-bf835d1ec948.png)
+
+Finally on machine B a new device was created
+
+![image](https://user-images.githubusercontent.com/61421800/197923517-34b1d9fe-94b3-4139-ab21-3d113d186555.png)
+
+![image](https://user-images.githubusercontent.com/61421800/197925304-3a5ac784-2993-447c-9043-5a950879a911.png)
+
+Finally after all the devices were created, the admin device can ping both machine A and B.
+![image](https://user-images.githubusercontent.com/61421800/197925208-3a3e2648-53c0-4674-a253-faaf123c2c37.png)
+
+On machine A it can ping the admin machine, but can not ping machine B.
+
+![image](https://user-images.githubusercontent.com/61421800/197925455-fdca13e7-277b-492e-9939-94110e4688d3.png)
+
+On machine B it can ping the admin machine, but can not ping machine A.
+
+![image](https://user-images.githubusercontent.com/61421800/197925612-7b6e714c-4ec1-4484-9066-a516782ec525.png)
 
 
 ## Configuring NAT Gateway
