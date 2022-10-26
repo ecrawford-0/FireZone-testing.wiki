@@ -9,60 +9,33 @@ The following will test the different use cases Firezone promotes which include:
 ## Configuring and Testing Split Tunnel VPN
 In this configuration it will allow only certain IPs to be accessible when connected to the VPN. 
 
-To configure a split tunnel go to Defaults Section under Settings
+To configure a split tunnel go to Defaults Section under Settings and add the desired IPs, in this example `8.8.8.8/32` and 10.3.2.1 will be routed through firezone.
 
-![image](https://user-images.githubusercontent.com/61421800/197926293-3590b800-8732-42b2-aec9-737163c42a57.png)
-Then scroll to the bottom and save the changes
+![image](https://user-images.githubusercontent.com/61421800/197927353-8e036f1d-73a8-4bd3-8f60-7d3765057b7c.png)
+
+After scroll to the bottom and save the changes
 
 ![image](https://user-images.githubusercontent.com/61421800/196826751-baaa3ad1-78c5-4593-9aa4-e27b52aa5b88.png)
 
 All Wireguard configurations will need to be regenerated for the split tunnel configuration to go into effect or the users/a system administrator can update the wireguard connection to have the updated allowed IPs. 
 
-![image](https://user-images.githubusercontent.com/61421800/196990099-ffcca6c2-9758-4687-8f78-c87f50bdc5cb.png)
+A new device was created, notice the new allowed IPs is present 
 
-The machine with the ip address of 192.168.10.12 was on the allowed list, and the corresponding wireguard connection was updated. 
+![image](https://user-images.githubusercontent.com/61421800/197929390-492bbfc2-8628-4a60-9368-05f91a4df502.png)
 
-![image](https://user-images.githubusercontent.com/61421800/196990194-cd74ed22-e754-4d04-b212-2a4a968d4251.png)
+Next finish creating the device.  
 
-For the other machine that wasn't added to the Allowlist (192.168.10.13), it could not connect to anything while connected to the wireguard VPN even after the 
+To confirm the split tunnel is working disconnect from the vpn and run a traceroute to `8.8.8.8`. It will show the network traffic going to the gateway and then out.
 
-![image](https://user-images.githubusercontent.com/61421800/196992412-af0f3f84-376f-40b0-a719-73c12e145562.png)
+![image](https://user-images.githubusercontent.com/61421800/197929705-81a12e13-874d-4bf5-82dd-8d5cb2ddf49e.png)
 
+When connected to the vpn the traffic will go first through firezone before eventually making it to `8.8.8.8`. 
 
-If the `192.168.10.13` machine was added to the allow list on the as an admin
+![image](https://user-images.githubusercontent.com/61421800/197929974-16ca349e-21fc-42f2-8a44-7e174209e5e3.png)
 
-![image](https://user-images.githubusercontent.com/61421800/196993862-a4729322-aa8a-434d-a003-72a574814c68.png)
+When trying to connect to any other resource besides `8.8.8.8` or `10.3.2.1` the traffic will not travel through firezone. The following example a traceroute to the ip address `142.250.80.46` is ran and the traffic goes to the gateway. 
 
-And then the wireguard connection was updated on the `192.168.10.13` machine
-
-![image](https://user-images.githubusercontent.com/61421800/196993802-ef6c2243-3f1f-49bd-a1dc-c395e6be12c8.png)
-
-Then the `192.168.10.13` machine will still not be able to connect
-
-![image](https://user-images.githubusercontent.com/61421800/196995706-382811dd-f241-4c5a-bb15-41c66211ea62.png)
-
-_From further testing conducted it appears that trying to update pre-existing wireguard connections yields inconsistent results...More testing will be done to determine if the best course of action would be to create completely new wireguard connections after the split-tunnel has been setup._
-
-In the following test 2 machines were used:
-- machine A
-  - related user: deviceA@A.com
-  - related ip address: 192.168.10.13
-
-- machine B
-  - related user: deviceB@B.com
-
-As an admin user `192.168.10.12/24` was allowed and saved.
-
-![image](https://user-images.githubusercontent.com/61421800/197913956-6ddd5ba4-f473-4aee-b5ff-368877c31bd1.png)
-
-On Machine A, logged in as deviceA@A.com, a new device was created. This would only allow 192.168.10.12 to connect to the firezone server.
-
-![image](https://user-images.githubusercontent.com/61421800/197914110-f36e66ab-f3ba-49d6-8437-1e96b070bee6.png)
-
-
-On Machine B, logged in as deviceB@B.com, a new device was created. This would only allow 192.168.10.12 to connect to the firezone server.
-
-![image](https://user-images.githubusercontent.com/61421800/197905034-e496d7aa-b221-4c5d-a8ad-3d84d8f2b0ff.png)
+![image](https://user-images.githubusercontent.com/61421800/197930754-896d0ca3-711c-4644-88d6-dab1608908dd.png)
 
 
 
