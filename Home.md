@@ -16,8 +16,12 @@ Deliverables:
 - [[Users and Devices]]
 - [[Egress Rules Tutorials and Testing]]
 - [[Account Security]]
+- [[Use Case Testing]]
 ## 📹 Video tutorials 📹
 - [Deployment tutorial videos](https://github.com/ecrawford-0/FireZone-testing/wiki/Deployment-Vidoes) 
 - [[Users and Devices videos]]
 - [[Egress Rules Tutorials and Testing video]]
 - [[Account Security Tutorials and Testing video]]
+- [[Use Case Testing Videos]]
+
+
