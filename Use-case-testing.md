@@ -136,9 +136,10 @@ The device was created
 
 ![image](https://user-images.githubusercontent.com/61421800/197803394-9d0c863d-1db9-4200-b5bf-a247b299beb3.png)
 
-The wiregaurd VPN was enabled, but can not reach the VPN server.
+Checking the public IP address before connecting to vpn the address is `216.93.146.167`
 
-![image](https://user-images.githubusercontent.com/61421800/197804036-e39b525a-d0ea-4b9c-93b3-4ea86fba61a2.png)
+![image](https://user-images.githubusercontent.com/61421800/198180841-750296a5-3651-4721-ab22-6c9962f9beff.png)
 
+After connecting the VPN, the IP address will change to `34.170.114.2`
 
-
+All devices connected to this firezone instance will have the public IP address.
