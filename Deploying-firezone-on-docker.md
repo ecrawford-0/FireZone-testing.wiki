@@ -45,8 +45,9 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ![image](https://user-images.githubusercontent.com/61421800/198902879-19330fda-66fd-45dd-8bd7-dd01eba3609c.png)
 
 ## Install FireZone automatically
-
-Download the script make it execuatable and run the script 
+_make sure that docker and docker composer are installed before proceeding._
+ 
+Download the script make it executable and run the script 
 ```
 wget https://github.com/firezone/firezone/raw/master/scripts/install.sh; chmod +x install.sh ; sudo bash install.sh
 ```
@@ -61,3 +62,25 @@ If everything works out then the firezone logo will be displayed and it will gen
 
 
 ## Installing FireZone manually
+
+_make sure that docker and docker composer are installed before proceeding._
+
+Download the docker template 
+```
+curl -fsSL https://raw.githubusercontent.com/firezone/firezone/master/docker-compose.prod.yml -o docker-compose.yml
+```
+
+Next generate the secrets 
+```
+sudo docker run --rm firezone/firezone bin/gen-env > .env
+```
+Edit the secrets file, change the `EXTERNAL_URL` and `DEFAULT_ADMIN_PASSWORD`
+
+![image](https://user-images.githubusercontent.com/61421800/198910385-f7e88c0b-2269-420c-bf79-c1f79a5787bf.png)
+
+bring the docker container back up 
+```
+sudo docker compose up -d
+```
+
+finally 
