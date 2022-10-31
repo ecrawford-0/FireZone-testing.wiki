@@ -38,6 +38,7 @@ echo \
 Install docker and the necessary plugins, make sure the docker compose is newer than 2.0
 
 ```
+sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
 
@@ -52,6 +53,11 @@ wget https://github.com/firezone/firezone/raw/master/scripts/install.sh; chmod +
 
 Several questions will be asked before the installation process begins
 
-![image](https://user-images.githubusercontent.com/61421800/198903067-69213297-0f8f-400d-af56-157700bc06d6.png)
+![image](https://user-images.githubusercontent.com/61421800/198909157-bd818212-be4e-4f4e-ab1c-1ef6f6b10be1.png)
+
+If everything works out then the firezone logo will be displayed and it will generate the admin credentials
+
+![image](https://user-images.githubusercontent.com/61421800/198909186-af5ab983-0edd-4b56-ab95-f5b336b95bc7.png)
+
 
 ## Installing FireZone manually
