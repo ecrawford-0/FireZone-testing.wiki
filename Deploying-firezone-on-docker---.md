@@ -2,6 +2,7 @@
 
 The following will demonstrate how to install firezone on docker. 
 
+**Note installing via docker was having issues for Firezone version 0.6 and was not successfully installed. It is possible that firezone will be updated and docker installation will run smoother.**
 
 ## Pre-Installation
 
